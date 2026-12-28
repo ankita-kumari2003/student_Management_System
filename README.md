@@ -37,21 +37,23 @@ This project demonstrates practical knowledge of Django web development, databas
 ## 📸 Project Screenshots
 
 ### 1. Home Page
-![Home Page](screenshots/home.png)
+![Home page of the Student Management System showing the main dashboard and navigation options](screenshots/home.png)
 
 ### 2. Student List
-![Student List](screenshots/student list.png)
+![Student list page displaying student records in a table within the management interface](screenshots/studentlist.png)
 
 ### 3. Add Student
-![Add Student](screenshots/add student.png)(screenshots/add student 1.png)
+![Add student page showing a form for entering a new student's details](screenshots/addstudent.png)
 
+![Add student page displaying a second view of the student registration form](screenshots/addstudent1.png)
 
 ### 4. Update Student
-![Update Student](screenshots/update student.png)
+![Update student page showing an existing student record in an editable form](screenshots/updatestudent.png)
 
 ### 5. Bulk Add Students
-![Bulk Add Student](screenshots/bulk add student.png)
-(screenshots/bulk add student1.png)
+![Bulk add student page showing controls for adding multiple student records at once](screenshots/bulkaddstudent.png)
+
+![Bulk add student page showing a second view of the batch import or entry form](screenshots/bulkaddstudent1.png)
 
 
 
