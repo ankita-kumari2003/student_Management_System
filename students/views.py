@@ -96,7 +96,7 @@ def delete_student(request, id):
     return redirect('student_list')
 
 
-#
+# Bulk Add Students
 
 from django.forms import modelformset_factory
 
