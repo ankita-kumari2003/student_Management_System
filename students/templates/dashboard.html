@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>Dashboard</h1>
+
+    <div class="card">
+
+        <h3>Total Students</h3>
+
+        <h1>{{ total_students }}</h1>
+
+    </div>
+
+
+    <h2>Recent Students</h2>
+
+    <table>
+
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Course</th>
+        </tr>
+
+        {% for student in recent_students %}
+
+        <tr>
+            <td>{{ student.name }}</td>
+            <td>{{ student.email }}</td>
+            <td>{{ student.course }}</td>
+        </tr>
+
+        {% empty %}
+
+        <tr>
+            <td colspan="3">No students registered yet.</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <br>
+
+    <a href="{% url 'add_student' %}" class="btn">
+        Add New Student
+    </a>
+
+</div>
+
+{% endblock %}

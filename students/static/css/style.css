@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #202b3c;
+    position: fixed;
+    padding: 25px 15px;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.sidebar a:hover {
+    background: #34445c;
+}
+
+/* Main content */
+
+.main-content {
+    margin-left: 230px;
+    padding: 25px;
+}
+
+header {
+    background: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.container h1 {
+    margin-bottom: 25px;
+}
+
+/* Dashboard card */
+
+.card {
+    background: #e6efff;
+    padding: 25px;
+    width: 250px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.card h1 {
+    color: #2456a6;
+    margin-top: 15px;
+}
+
+/* Forms */
+
+form p {
+    margin-bottom: 15px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-control {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #2456a6;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background: #2456a6;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 10px 5px 10px 0;
+}
+
+.btn:hover {
+    background: #173d7c;
+}
+
+.cancel {
+    background: #777;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #202b3c;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+td a {
+    color: #2456a6;
+    text-decoration: none;
+    margin-right: 8px;
+}
+
+/* Delete button */
+
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    padding: 7px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #b52a37;
+}
+
+/* Search */
+
+.search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-form input {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Messages */
+
+.message {
+    background: #d9f3df;
+    color: #17632b;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar a {
+        display: inline-block;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 12px;
+        overflow-x: auto;
+    }
+
+    .search-form input {
+        width: 100%;
+    }
+
+    table {
+        min-width: 750px;
+    }
+}
